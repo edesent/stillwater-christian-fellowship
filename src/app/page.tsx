@@ -313,6 +313,14 @@ const happeningCards: {
   },
   {
     enabled: true,
+    startsAt: "2026-12-01T00:00:00-05:00",
+    expiresAt: "2026-12-05T13:00:00-05:00",
+    title: "Operation Decoration!",
+    image: "/12-5-26-operation-decoration-ladies-caring-sharing.png",
+    alt: "Ladies Caring and Sharing Operation Decoration ministry invitation for December 5, 2026 at Still Water Christian Fellowship",
+  },
+  {
+    enabled: true,
     startsAt: "2026-10-19T00:00:00-04:00",
     expiresAt: "2026-10-24T12:00:00-04:00",
     title: "Always Be Abounding In The Work of The Lord",
