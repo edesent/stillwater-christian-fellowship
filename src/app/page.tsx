@@ -305,6 +305,14 @@ const happeningCards: {
   },
   {
     enabled: true,
+    startsAt: "2026-12-01T10:56:00-05:00",
+    expiresAt: "2026-12-02T19:00:00-05:00",
+    title: "This Week @ SWCF",
+    image: "/weekof11-30-26.png",
+    alt: "Weekly ministry opportunities for December 2, 2026 at Still Water Christian Fellowship",
+  },
+  {
+    enabled: true,
     startsAt: "2026-10-19T00:00:00-04:00",
     expiresAt: "2026-10-24T12:00:00-04:00",
     title: "Always Be Abounding In The Work of The Lord",
