@@ -497,7 +497,7 @@ function HappeningCards() {
     if (card.startsAt && now < new Date(card.startsAt)) return false;
     if (card.expiresAt && now >= new Date(card.expiresAt)) return false;
     return true;
-  });
+  }).sort((a, b) => Number(Boolean(b.pinned)) - Number(Boolean(a.pinned)));
 
   if (activeCards.length === 0) return null;
 
