@@ -33,12 +33,22 @@ export const dynamic = "force-dynamic";
 
 const happeningCards: {
   enabled: boolean;
+  pinned?: boolean;
   startsAt?: string;
   expiresAt?: string;
   title: string;
   image: string;
   alt: string;
 }[] = [
+  {
+    enabled: true,
+    pinned: true,
+    startsAt: "2026-12-06T14:51:00-05:00",
+    expiresAt: "2026-12-25T09:00:00-05:00",
+    title: "Invitation to Our Christmas Eve Candle Service",
+    image: "/2026-celebratethesaviourinvite.png",
+    alt: "Celebrate the Saviour Christmas Eve Candle Service invitation at Still Water Christian Fellowship",
+  },
   {
     enabled: true,
     startsAt: "2026-07-23T00:00:00-04:00",
