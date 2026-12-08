@@ -51,6 +51,14 @@ const happeningCards: {
   },
   {
     enabled: true,
+    startsAt: "2026-12-08T16:36:00-05:00",
+    expiresAt: "2026-12-09T19:00:00-05:00",
+    title: "This Week At SWCF!",
+    image: "/weekof12-7-26.png",
+    alt: "Weekly ministry opportunities for December 9, 2026 at Still Water Christian Fellowship",
+  },
+  {
+    enabled: true,
     startsAt: "2026-07-23T00:00:00-04:00",
     expiresAt: "2026-07-27T09:00:00-04:00",
     title: "See You All On Sunday!",
