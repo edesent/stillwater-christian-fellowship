@@ -51,6 +51,14 @@ const happeningCards: {
   },
   {
     enabled: true,
+    startsAt: "2026-12-17T13:39:00-05:00",
+    expiresAt: "2026-12-21T09:00:00-05:00",
+    title: "Please Join Us This Sunday!",
+    image: "/12-20-26-sunday-morning-service.png",
+    alt: "Sunday morning service invitation for December 20, 2026 at Still Water Christian Fellowship",
+  },
+  {
+    enabled: true,
     startsAt: "2026-12-14T13:00:00-05:00",
     expiresAt: "2026-12-19T10:00:00-05:00",
     title: "This Week At SWCF!",
