@@ -59,6 +59,14 @@ const happeningCards: {
   },
   {
     enabled: true,
+    startsAt: "2026-12-31T15:20:00-05:00",
+    expiresAt: "2027-01-04T09:00:00-05:00",
+    title: "Please Join Us This Sunday!",
+    image: "/1-3-27-sunday-morning-service.png",
+    alt: "Sunday morning service invitation for January 3, 2027 at Still Water Christian Fellowship",
+  },
+  {
+    enabled: true,
     startsAt: "2026-12-26T00:00:00-05:00",
     expiresAt: "2026-12-28T09:00:00-05:00",
     title: "Please Join Us This Sunday!",
